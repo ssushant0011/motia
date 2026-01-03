@@ -57,7 +57,7 @@
     "@types/react-dom": "^19.1.5",
     "@vitejs/plugin-react": "^4.6.0",
     "concurrently": "^9.2.0",
-    "storybook": "^9.0.13",
+    "storybook": "^9.1.17",
     "tailwindcss": "^4.1.10",
     "typescript": "^5.8.3",
     "vite": "^7.0.0",
